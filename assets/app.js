@@ -268,6 +268,7 @@ function downloadIcs(name, text){
 
 const ICON_CAL = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4M12 13v5M9.5 15.5h5"/></svg>';
 const ICON_DOC = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg>';
+const ICON_SELF = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>';
 const ICON_EVAL = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l2.5 2.5L16 9"/><rect x="4" y="3" width="16" height="18" rx="3"/></svg>';
 const ICON_LINK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4"/></svg>';
 
@@ -372,7 +373,7 @@ function renderHome(data){
     ${hero}
     <div class="section-head">
       <h2>Le semestre</h2>
-      <div class="actions"><a class="btn" href="eval.html">${ICON_EVAL}Comment je suis évalué·e</a><button class="btn" id="ics-all">${ICON_CAL}Tous les rendus dans mon agenda</button></div>
+      <div class="actions"><a class="btn" href="eval.html">${ICON_EVAL}Comment je suis évalué·e</a><a class="btn" href="autoevaluation-s5.html">${ICON_SELF}Mon autoévaluation</a><button class="btn" id="ics-all">${ICON_CAL}Tous les rendus dans mon agenda</button></div>
     </div>
     ${gantt(data, mps, g, now)}
     ${mobileList(data, mps, g, now)}
